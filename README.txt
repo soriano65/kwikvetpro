@@ -1,0 +1,1 @@
+KwikVetPro Wix-capture reproduction with user-provided original Google Play and App Store badges installed across desktop and mobile pages. Original Wix layout and phone mockups retained, including prior measured desktop refinements. Web3Forms access key configured. Exact visual equivalence and live form delivery are not certified. Copyright 2026; partners@kwikvet.com.
