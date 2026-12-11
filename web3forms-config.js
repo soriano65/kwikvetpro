@@ -1,1 +1,0 @@
-window.KWIKVET_WEB3FORMS_ACCESS_KEY = '8bd69f5e-5bfe-48dd-a6f3-789e81e91fce';
