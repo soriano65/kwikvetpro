@@ -1,0 +1,1 @@
+KwikVetPro revised package. Web3Forms access key configured from owner-provided key. The form submits via AJAX and shows success only after a successful API response, otherwise an error. Live submission/delivery has not been tested. App-store buttons remain unchanged as requested. Copyright 2026, email partners@kwikvet.com.
